@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marquesina - Mauro Rodarte</title>
+    <link rel="stylesheet" href="mi_estilo.css">
+    <style>
+        .marquesina {
+            background-color: #f39c12;
+            color: #2c3e50;
+            padding: 15px;
+            text-align: center;
+            overflow: hidden;
+            white-space: nowrap;
+        }
+        .marquesina span {
+            display: inline-block;
+            animation: scrollMarquesina 10s linear infinite;
+            font-weight: bold;
+        }
+        @keyframes scrollMarquesina {
+            0% { transform: translateX(100%); }
+            100% { transform: translateX(-100%); }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>📢 Marquesina JavaScript</h1>
+            <p>Mauro Enrique Rodarte Lopez | Villahermosa, Tabasco</p>
+        </div>
+        <div class="marquesina">
+            <span>🚀 ¡Bienvenido a mi portafolio de JavaScript! 🚀 | Estudiante K11 | Aprendiendo con IA | Mauro Rodarte</span>
+        </div>
+        <div class="content">
+            <p>Este mensaje se desplaza automáticamente. Puedes modificar la velocidad y el texto.</p>
+        </div>
+        <div class="footer">
+            <p>Marquesina animada con CSS y JavaScript | Mauro Rodarte</p>
+        </div>
+    </div>
+    <script>
+        console.log("✅ Marquesina cargada correctamente - " + new Date().toLocaleString());
+    </script>
+</body>
+</html>

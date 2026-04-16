@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Botón Interactivo - Mauro Rodarte</title>
+    <link rel="stylesheet" href="mi_estilo.css">
+    <style>
+        .boton-container {
+            text-align: center;
+            padding: 40px;
+        }
+        button {
+            background-color: #3498db;
+            color: white;
+            padding: 12px 24px;
+            font-size: 1.2em;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: transform 0.2s, background-color 0.2s;
+        }
+        button:hover {
+            background-color: #2980b9;
+            transform: scale(1.05);
+        }
+        button:active {
+            transform: scale(0.95);
+        }
+        .contador {
+            margin-top: 20px;
+            font-size: 1.5em;
+            font-weight: bold;
+            color: #2c3e50;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🔘 Botón Interactivo</h1>
+            <p>Mauro Enrique Rodarte Lopez | Villahermosa, Tabasco</p>
+        </div>
+        <div class="boton-container">
+            <button id="miBoton">Haz clic aquí</button>
+            <div class="contador">Clics: <span id="contador">0</span></div>
+        </div>
+        <div class="footer">
+            <p>Botón con contador de clics usando JavaScript | Mauro Rodarte</p>
+        </div>
+    </div>
+    <script>
+        let contador = 0;
+        const boton = document.getElementById('miBoton');
+        const contadorSpan = document.getElementById('contador');
+
+        boton.addEventListener('click', function() {
+            contador++;
+            contadorSpan.textContent = contador;
+            console.log(`✅ Mauro - Botón presionado - Clics totales: ${contador} - ${new Date().toLocaleTimeString()}`);
+        });
+
+        console.log("✅ Botón interactivo cargado - " + new Date().toLocaleString());
+        console.log("Portafolio de Mauro Enrique Rodarte Lopez");
+    </script>
+</body>
+</html>
